@@ -80,6 +80,15 @@ const projects = [
     image: "/projects/navoke.webp",
     imageAlt: "A connected browser workflow becoming a reusable Navoke action",
   },
+  {
+    index: "05",
+    name: "Actuator Digital",
+    type: "SOFTWARE & GAME DEVELOPMENT STUDIO",
+    description: "The studio I founded to help teams design and build custom software, games, and interactive experiences.",
+    href: "https://actuator.digital/",
+    image: "/projects/actuator-digital.jpg",
+    imageAlt: "",
+  },
 ];
 
 export default function Home() {
