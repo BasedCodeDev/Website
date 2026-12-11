@@ -87,8 +87,7 @@ const projects = [
     description: "An open-source terminal UI for finding and switching between Codex sessions across projects, including sessions waiting for input or approval.",
     href: "https://tracr.basedcode.dev/",
     image: "/projects/tracr.webp",
-    imageAlt: "Tracr’s pixel-art flame over its terminal session list",
-    imageOverlay: "/projects/tracr-flame.svg",
+    imageAlt: "Tracr’s pixel-art flame shooting to the right on a dark grey background",
   },
   {
     index: "06",
@@ -325,9 +324,8 @@ export default function Home() {
           <div className="project-list">
             {projects.map((project) => (
               <a className="project-card" href={project.href} target="_blank" rel="noreferrer" key={project.name} data-reveal-item>
-                <span className={project.imageOverlay ? "project-image project-image--layered" : "project-image"}>
+                <span className="project-image">
                   <img src={project.image} alt={project.imageAlt} loading="lazy" />
-                  {project.imageOverlay && <img className="project-image-overlay" src={project.imageOverlay} alt="" loading="lazy" />}
                   <span className="project-index">{project.index}</span>
                 </span>
                 <div className="project-copy"><small>{project.type}</small><h3>{project.name}</h3><p className="project-description">{project.description}</p></div>
