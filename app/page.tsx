@@ -82,21 +82,21 @@ const projects = [
   },
   {
     index: "05",
-    name: "Actuator Digital",
-    type: "SOFTWARE & GAME DEVELOPMENT STUDIO",
-    description: "The studio I founded to help teams design and build custom software, games, and interactive experiences.",
-    href: "https://actuator.digital/",
-    image: "/projects/actuator-digital.jpg",
-    imageAlt: "",
-  },
-  {
-    index: "06",
     name: "Tracr",
     type: "DEVELOPER TOOLS",
     description: "An open-source terminal UI for finding and switching between Codex sessions across projects, including sessions waiting for input or approval.",
     href: "https://tracr.basedcode.dev/",
     image: "/projects/tracr.webp",
     imageAlt: "Tracr’s Activity panel showing Codex sessions grouped by project",
+  },
+  {
+    index: "06",
+    name: "Actuator Digital",
+    type: "SOFTWARE & GAME DEVELOPMENT STUDIO",
+    description: "The studio I founded to help teams design and build custom software, games, and interactive experiences.",
+    href: "https://actuator.digital/",
+    image: "/projects/actuator-digital.jpg",
+    imageAlt: "",
   },
 ];
 
