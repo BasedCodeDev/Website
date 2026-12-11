@@ -87,7 +87,7 @@ const projects = [
     description: "An open-source terminal UI for finding and switching between Codex sessions across projects, including sessions waiting for input or approval.",
     href: "https://tracr.basedcode.dev/",
     image: "/projects/tracr.webp",
-    imageAlt: "Tracr’s Activity panel showing Codex sessions grouped by project",
+    imageAlt: "Tracr’s pixel-art flame shooting to the right on a dark grey background",
   },
   {
     index: "06",
