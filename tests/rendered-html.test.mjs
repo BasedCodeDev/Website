@@ -59,6 +59,7 @@ test("exports the BasedCode homepage for static hosting", async () => {
   assert.ok(tracrCard);
   assert.match(tracrCard, /<h3>Tracr<\/h3>/);
   assert.match(tracrCard, /src="\/projects\/tracr\.webp"/);
+  assert.match(tracrCard, /class="project-image-overlay" src="\/projects\/tracr-flame\.svg" alt=""/);
   assert.match(html, /https:\/\/brand\.basedcode\.dev\//);
   assert.match(html, /Brand guide/);
   assert.match(html, /<nav aria-label="Primary navigation"><a href="#socials">Start here<\/a><a href="#projects">Projects<\/a><a href="#about">About<\/a><\/nav>/);
@@ -146,6 +147,7 @@ test("keeps required static assets in the Pages artifact", async () => {
     "dist/client/projects/on-point-environment.jpg",
     "dist/client/projects/navoke.webp",
     "dist/client/projects/tracr.webp",
+    "dist/client/projects/tracr-flame.svg",
   ];
 
   await Promise.all(requiredAssets.map((asset) => access(new URL(asset, projectRoot))));
